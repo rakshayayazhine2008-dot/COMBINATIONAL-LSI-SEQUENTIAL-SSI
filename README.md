@@ -4,9 +4,6 @@
 https://github.com/user-attachments/assets/f926b1c2-6703-4923-9306-fcea34dc83d7
 
 
-https://github.com/user-attachments/assets/17e36ecf-19ed-4f21-a6a1-d19915eef6ce
-
-
 #FLIP FLOPS
 
 
