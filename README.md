@@ -21,6 +21,8 @@ https://github.com/user-attachments/assets/fb8b0068-6570-4376-9a71-66d9d052b869
 
 
 #MASTER-SLAVE FLIP FLOP
+
+
 https://github.com/user-attachments/assets/3208eba2-1502-42c0-8aa8-ee5bb84e13a4
 
 
